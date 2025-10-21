@@ -1,0 +1,25 @@
+<ion-tabs>
+  <ion-router-outlet></ion-router-outlet>
+
+  <ion-tab-bar slot="bottom">
+    <ion-tab-button tab="home" [routerLink]="['/tabs/tab1']">
+      <ion-icon name="home-outline"></ion-icon>
+      <ion-label>Ana Sayfa</ion-label>
+    </ion-tab-button>
+
+    <ion-tab-button tab="profile" [routerLink]="['/tabs/tab2']">
+      <ion-icon name="person-outline"></ion-icon>
+      <ion-label>Profil</ion-label>
+    </ion-tab-button>
+
+    <ion-tab-button tab="settings" [routerLink]="['/tabs/tab3']">
+      <ion-icon name="settings-outline"></ion-icon>
+      <ion-label>Ayarlar</ion-label>
+    </ion-tab-button>
+
+    <ion-tab-button tab="logout" [routerLink]="['/tabs/logout']">
+      <ion-icon name="log-out-outline"></ion-icon>
+      <ion-label>Çıkış</ion-label>
+    </ion-tab-button>
+  </ion-tab-bar>
+</ion-tabs>
